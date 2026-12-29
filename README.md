@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/cover.png" alt="Cover: spheres rolling towards the minimum of an energy landscape" width="100%" />
+  <img src="assets/cover.png" alt="Quantum circuit with RY and CZ gates on eight qubits, with one layer outlined" width="100%" />
 </p>
 
 # VQE minimization strategies
